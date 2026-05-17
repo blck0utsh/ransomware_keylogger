@@ -1,0 +1,5 @@
+venv/
+*.pyc
+__pycache__/
+.sys_log.txt
+chave.key
